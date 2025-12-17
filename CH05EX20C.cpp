@@ -15,7 +15,7 @@ int main()
 	{
 		if (num < 0)  
 		{
-			cout << "Negtive number found in the data." << endl;
+			cout << "Negative number found in the data." << endl;
 			cin >> num;
 			continue;
 		}
