@@ -1,7 +1,7 @@
 # CSCI124-CH05-EXAMPLES
 Programming Examples From C++ Programming: From Problem Analysis to Program Design by DS Malik  
 **CH05EX01A** - Example of a calorie calculator without loops.  
-**CH05EX01B** - Example of a calorie calculatore with looping structures.  
+**CH05EX01B** - Example of a calorie calculator with looping structures.  
 **CH05EX03** - This program computes and outputs the total number of boxes of cookies sold, the revenue, and the average number of boxes sold per volunteer.  Sample run information is included in *CH05EX03data.txt*.  
 **CH05EX04** - Similar program as above, but adjusted to have any number of volunteers and end with a sentinel value.  Sample run information is included in *CH05EX04data.txt*.  
 **CH05EX05** - This program uses a sentinel controlled *while* loop to read letter codes and print the corresponding digit.  
